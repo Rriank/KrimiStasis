@@ -17,12 +17,23 @@ ALIASES = {
     "country_name": ("country_name", "country", "country/area", "countryterritoryarea"),
     "country_code": ("country_code", "country_iso3", "iso3", "country_territory_code"),
     "year": ("year", "reporting_year", "year_of_data"),
-    "pathogen": ("pathogen", "organism", "bacterial_species"),
-    "antimicrobial": ("antimicrobial", "antibiotic", "antimicrobial_agent"),
+    "pathogen": ("pathogen", "organism", "bacterial_species", "pathogenname"),
+    "antimicrobial": ("antimicrobial", "antibiotic", "antimicrobial_agent", "abtargets"),
     "specimen_group": ("specimen_group", "specimen", "specimen_type", "infection_type"),
     "resistant_count": ("resistant_count", "number_resistant", "resistant"),
-    "tested_count": ("tested_count", "number_tested", "tested", "isolates_with_ast"),
-    "reported_resistance_pct": ("reported_resistance_pct", "resistance_pct", "percent_resistant"),
+    "tested_count": (
+        "tested_count",
+        "number_tested",
+        "tested",
+        "isolates_with_ast",
+        "interpretableast",
+    ),
+    "reported_resistance_pct": (
+        "reported_resistance_pct",
+        "resistance_pct",
+        "percent_resistant",
+        "percentresistant",
+    ),
     "reporting_status": ("reporting_status", "status"),
 }
 REQUIRED = ("country_name", "year", "pathogen", "antimicrobial")
